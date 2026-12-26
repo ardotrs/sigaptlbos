@@ -1,0 +1,6 @@
+{
+  "name": "MEKONDO TL-BOS — Inspektorat Daerah Provinsi Sulawesi Tenggara",
+  "description": "Sistem Informasi Monitoring dan Evaluasi Tindak Lanjut Hasil Pengawasan Dana BOSP dan TGR BOSP pada SMA, SMK, dan SLB Provinsi Sulawesi Tenggara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
